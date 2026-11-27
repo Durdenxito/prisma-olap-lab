@@ -48,7 +48,7 @@ La reconciliación se prueba con tres hechos: ventas de 1200 y 500 peniques, y u
 
 El proyecto incluye siete pruebas del motor, seis de preparación y tres de navegador. Las de Python comprueban exactitud de importes y conservación de líneas durante la preagregación. Las del navegador verifican el Worker WASM, los filtros combinados, la exportación y la disposición móvil. El CSV cargado se contrasta con la huella SHA-256 y el número de hechos del manifiesto.
 
-La interfaz indica el período observado: del 1 de diciembre de 2010 al 9 de diciembre de 2011. Es un detalle importante al comparar meses o años: los dos diciembres son parciales y los años no representan períodos completos. Tampoco se presenta el conteo de líneas como si fuera un conteo de facturas o clientes distintos.
+La interfaz indica el período observado: del 1 de diciembre de 2010 al 9 de diciembre de 2011. Es un detalle importante al comparar meses o años: diciembre de 2011 es parcial y 2010 solo aporta el último mes del año. Los años no representan períodos completos. Tampoco se presenta el conteo de líneas como si fuera un conteo de facturas o clientes distintos.
 
 `quality.yml` ejecuta las pruebas del motor y de preparación con cada cambio o pull request. `deploy.yml` repite esas verificaciones, descarga el XLSX, prepara los hechos y construye con Vite. Después ejecuta Playwright y publica en Pages solo si las pruebas aprueban. El modelo y el reporte de navegador quedan como artefactos durante treinta días.
 

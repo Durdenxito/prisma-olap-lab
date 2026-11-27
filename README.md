@@ -49,7 +49,7 @@ Las medidas se agregan con `sum`. Los subtotales incluyen sus detalles: sumarlos
 
 Chen, D. (2015). **Online Retail**. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33. Licencia CC BY 4.0. Fuente: https://archive.ics.uci.edu/dataset/352/online+retail.
 
-La preparación inicial leyó **541.909 líneas**, aceptó **539.392** y excluyó **2.517** por precio inválido/no positivo. El modelo resultante tiene **2.240 hechos diarios**, un importe neto de **£9.769.872,05** y **5.310.802 unidades netas**. El período es del **1 de diciembre de 2010 al 9 de diciembre de 2011**: ambos diciembres son períodos parciales de observación.
+La preparación inicial leyó **541.909 líneas**, aceptó **539.392** y excluyó **2.517** por precio inválido/no positivo. El modelo resultante tiene **2.240 hechos diarios**, un importe neto de **£9.769.872,05** y **5.310.802 unidades netas**. El período es del **1 de diciembre de 2010 al 9 de diciembre de 2011**: 2010 solo aporta diciembre y diciembre de 2011 termina el día 9. Los años tienen distinta cobertura temporal.
 
 `manifest.json` registra conteos, motivos de exclusión, totales, fecha de generación y SHA-256 del XLSX y del CSV. El navegador verifica la huella del CSV y su número de hechos antes de habilitar las consultas. No se publican identificadores de cliente ni de factura.
 
